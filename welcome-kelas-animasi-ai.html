@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selamat Datang - Kelas Animasi AI Video & Gambar</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: radial-gradient(circle at 20% 20%, #C084FC 0%, transparent 45%),
+                radial-gradient(circle at 80% 0%, #F472B6 0%, transparent 50%),
+                radial-gradient(circle at 90% 80%, #818CF8 0%, transparent 45%),
+                linear-gradient(135deg, #4C1D95 0%, #7E22CE 35%, #BE185D 70%, #4C1D95 100%);
+    background-size: 200% 200%;
+    animation: sparkleMove 12s ease-in-out infinite;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    position: relative;
+    overflow-x: hidden;
+  }
+  @keyframes sparkleMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image:
+      radial-gradient(2px 2px at 10% 20%, #fff, transparent),
+      radial-gradient(2px 2px at 80% 10%, #fff, transparent),
+      radial-gradient(1.5px 1.5px at 50% 60%, #fff, transparent),
+      radial-gradient(2px 2px at 30% 80%, #fff, transparent),
+      radial-gradient(1.5px 1.5px at 70% 90%, #fff, transparent),
+      radial-gradient(2px 2px at 90% 50%, #fff, transparent),
+      radial-gradient(1.5px 1.5px at 15% 65%, #fff, transparent);
+    opacity: 0.6;
+    pointer-events: none;
+    animation: twinkle 3s ease-in-out infinite alternate;
+  }
+  @keyframes twinkle {
+    0% { opacity: 0.3; }
+    100% { opacity: 0.8; }
+  }
+  .card {
+    background: rgba(255,255,255,0.97);
+    max-width: 600px;
+    width: 100%;
+    border-radius: 20px;
+    padding: 40px 32px;
+    box-shadow: 0 10px 50px rgba(190, 24, 93, 0.45);
+    border: 3px solid #E879F9;
+    position: relative;
+    z-index: 1;
+  }
+  .bismillah {
+    text-align: center;
+    font-size: 1.1em;
+    color: #9D174D;
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+  h1 {
+    text-align: center;
+    color: #6B21A8;
+    font-size: 1.4em;
+    margin-bottom: 8px;
+    line-height: 1.4;
+  }
+  .by-line {
+    text-align: center;
+    color: #A21CAF;
+    margin-bottom: 24px;
+    font-size: 0.95em;
+  }
+  .section {
+    background: #FAF5FF;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 16px;
+    border-left: 4px solid #C026D3;
+  }
+  .section p { margin-bottom: 8px; line-height: 1.6; color: #4B5563; }
+  .section a {
+    color: #DC2626;
+    font-weight: 600;
+    word-break: break-all;
+  }
+  .btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #C084FC, #DB2777);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 6px;
+    text-align: center;
+  }
+  .btn.wa { background: linear-gradient(135deg, #25D366, #128C7E); }
+  .btn.yt { background: linear-gradient(135deg, #FF4E45, #CC1F1A); }
+  .warning {
+    background: #FDF4FF;
+    border: 2px dashed #E879F9;
+    border-radius: 12px;
+    padding: 16px;
+    margin: 18px 0;
+    text-align: center;
+  }
+  .warning p { color: #86198F; font-weight: 700; margin-bottom: 10px; }
+  .login-box {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+  .login-box .row { display:flex; gap:8px; align-items:center; width:100%; max-width:320px; }
+  .login-box label { width: 110px; text-align:left; font-weight:600; color:#6B21A8; font-size:0.9em; }
+  .login-box input {
+    flex: 1;
+    padding: 8px 10px;
+    border: 2px solid #E9A8F5;
+    border-radius: 8px;
+    font-size: 0.95em;
+  }
+  .center { text-align: center; }
+  .modul-text {
+    font-style: italic;
+    text-align: center;
+    color: #7E22CE;
+    margin: 18px 0;
+    line-height: 1.6;
+  }
+  .footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #6B7280;
+    line-height: 1.7;
+  }
+  .footer strong { color: #A21CAF; }
+  .err { color: #DC2626; font-size: 0.9em; display:none; margin-top:4px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="bismillah">Bismillahirrahmanirrahim</div>
+    <h1>Selamat datang yang baru bergabung di kelas ANIMASI AI VIDEO DAN GAMBAR</h1>
+    <div class="by-line">by @ummuhannah.makkah & @ferryaldina</div>
+
+    <div class="section">
+      <p>Segera bergabung ke group WhatsApp Pendampingan</p>
+      <p>Klik disini</p>
+      <a class="btn wa" href="https://chat.whatsapp.com/I8N1Jv3Vpvm0uKytENElUV?mode=gi_t" target="_blank">Gabung Group WhatsApp</a>
+    </div>
+
+    <div class="section">
+      <p>Silahkan segera simak materi dan mengerjakan tugas:</p>
+      <p>simak disini semua materi dan menu tugas klik disini:</p>
+      <p>———————————————————</p>
+      <p><strong>WEBSITE MATERI DAN TUGAS</strong></p>
+      <p><a href="https://materi-animasi-ai-gambar-video-new.netlify.app/" target="_blank" id="materiLink">https://materi-animasi-ai-gambar-video-new.netlify.app/</a></p>
+      <p>—————————————————-</p>
+    </div>
+
+    <div class="warning">
+      <p>📌<strong>CARA AKSES MASUKAN USERNAME DAN PASSWORD DIBAWAH INI</strong>‼️</p>
+      <div class="login-box">
+        <div class="row"><label>Username:</label><input type="text" id="userInput" placeholder="ANIMASIUMMUHANNAH"></div>
+        <div class="row"><label>Password:</label><input type="text" id="passInput" placeholder="UMMUHANNAH"></div>
+      </div>
+      <p class="err" id="errMsg">Username/Password salah, coba lagi.</p>
+      <button class="btn" style="border:none; cursor:pointer; margin-top:12px;" onclick="cekLogin()">Masuk ke Website Materi</button>
+    </div>
+
+    <div class="section">
+      <p>—————————————————-</p>
+      <p><strong>CARA AKSES LOGIN TONTON YOUTUBE DIBAWAH INI</strong></p>
+      <p><a class="btn yt" href="https://youtu.be/aAbfb1jkI-c?is=WsXNHaJ16pU8KKkr" target="_blank">Tonton Video Cara Akses</a></p>
+      <p>———————————————————</p>
+    </div>
+
+    <p class="modul-text">Silahkan bagi yang baru bergabung langsung baca Modul Belajarnya ya lalu ikutin step by step dan kerjain tugasnya ya😊</p>
+
+    <div class="footer">
+      <p>Jika ada kesulitan bisa japri saya <strong>08156076006</strong></p>
+      <p>Insya Allah dibalas secepatnya sesuai antrian chat</p>
+      <p><em>Jika slow respon mohon maaf karena perbedaan waktu 4 jam dengan Indonesia</em></p>
+    </div>
+  </div>
+
+<script>
+function cekLogin(){
+  const u = document.getElementById('userInput').value.trim();
+  const p = document.getElementById('passInput').value.trim();
+  const err = document.getElementById('errMsg');
+  if(u === 'ANIMASIUMMUHANNAH' && p === 'UMMUHANNAH'){
+    err.style.display = 'none';
+    window.open('https://materi-animasi-ai-gambar-video-new.netlify.app/', '_blank');
+  } else {
+    err.style.display = 'block';
+  }
+}
+</script>
+</body>
+</html>
